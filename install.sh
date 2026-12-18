@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-REPO="sfumato-ai/tela"
+REPO="${TELA_REPO:-sfumato-ai/tela"
 VERSION="${TELA_VERSION:-latest}"
 INSTALL_DIR="${TELA_INSTALL_DIR:-$HOME/.local}"
 [ "$INSTALL_DIR" = "/" ] || INSTALL_DIR="${INSTALL_DIR%/}"
