@@ -308,10 +308,6 @@ jobs:
         run: |
           set -euo pipefail
           cd release-assets
-          cp tela-linux-x86_64-cu128.tar.gz tela-linux-x86_64.tar.gz
-          cp tela-windows-x86_64-cu128.zip tela-windows-x86_64.zip
-          cp libtela_w4a4-linux-x86_64-cu128.so libtela_w4a4-linux-x86_64.so
-          cp tela_w4a4-windows-x86_64-cu128.dll tela_w4a4-windows-x86_64.dll
           LC_ALL=C sha256sum * > SHA256SUMS.txt
           cat SHA256SUMS.txt
 
